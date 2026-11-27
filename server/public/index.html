@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhoneDeck</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><span class="logo">Phone<b>Deck</b></span><span id="status" role="status">Not connected</span></header>
+
+<main id="connect">
+  <form id="form" class="card">
+    <h1>Connect your phone</h1>
+    <p>Open PhoneDeck on your phone, tap <b>Start sharing</b>, and type the code shown.</p>
+    <input id="code" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" maxlength="19" aria-label="Pairing code" required>
+    <button class="primary" id="go">Connect</button>
+    <p id="error" role="alert"></p>
+    <small>You'll need to tap Allow on the phone. Codes expire after 5 minutes.</small>
+  </form>
+</main>
+
+<main id="control" hidden>
+  <div class="phone">
+    <div id="screen"><video id="video" autoplay playsinline muted></video></div>
+    <nav>
+      <button data-key="back">◁ Back</button>
+      <button data-key="home">○ Home</button>
+      <button data-key="recents">▢ Recents</button>
+    </nav>
+  </div>
+  <aside class="card">
+    <h2>Type on phone</h2>
+    <p>Click a text field on the phone first.</p>
+    <form id="textform">
+      <textarea id="text" rows="3" maxlength="500" aria-label="Text to send"></textarea>
+      <button class="primary">Send text</button>
+    </form>
+    <p><small>Click to tap · hold to long-press · drag to swipe</small></p>
+    <p id="hint" role="status"></p>
+    <button id="disconnect" class="danger">Disconnect</button>
+  </aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

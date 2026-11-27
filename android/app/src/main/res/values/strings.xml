@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneDeck</string>
+    <string name="accessibility_description">Lets a laptop you have approved tap, swipe, press Back, Home and Recents, and type on this phone. It only acts while PhoneDeck is sharing.</string>
+</resources>

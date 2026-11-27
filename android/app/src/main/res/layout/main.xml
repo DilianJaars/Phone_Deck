@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#0C1113" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="PhoneDeck" android:textColor="#2DD4BF" android:textSize="28sp" android:textStyle="bold" />
+        <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textColor="#8B9A9E" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="Server address" android:textColor="#8B9A9E" />
+        <EditText android:id="@+id/server" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="ws://192.168.0.10:8080" android:inputType="textUri"
+            android:textColor="#E8EFEF" android:textColorHint="#506064" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Pairing code" android:textColor="#8B9A9E" />
+        <TextView android:id="@+id/code" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/button" android:gravity="center"
+            android:padding="20dp" android:textColor="#E8EFEF" android:textSize="24sp" android:fontFamily="monospace" />
+
+        <Button android:id="@+id/control" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="24dp" android:background="@drawable/button"
+            android:text="Enable control" android:textColor="#E8EFEF" />
+        <Button android:id="@+id/start" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:background="@drawable/button_primary"
+            android:text="Start sharing" android:textColor="#04201C" />
+        <Button android:id="@+id/stop" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:background="@drawable/button"
+            android:text="Stop" android:textColor="#FCA5A5" />
+    </LinearLayout>
+</ScrollView>
